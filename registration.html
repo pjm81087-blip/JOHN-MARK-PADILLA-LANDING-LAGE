@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>PDM Student Portal - Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="brand">PDM <span>Portal</span></div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="registration.html" class="active">Registration</a></li>
+    <li><a href="grades.html">Grades</a></li>
+    <li><a href="profile.html">Profile</a></li>
+  </ul>
+</nav>
+
+<div class="container">
+  <div class="page-title">
+    <h1>Course Registration</h1>
+    <p>Enroll in subjects for the upcoming semester.</p>
+  </div>
+
+  <div class="panel">
+    <h3 style="margin-top:0; color:var(--primary);">Student Information</h3>
+    <form class="form-grid" onsubmit="return false;">
+      <div class="field">
+        <label>Student Number</label>
+        <input type="text" placeholder="2023-00123">
+      </div>
+      <div class="field">
+        <label>Full Name</label>
+        <input type="text" placeholder="Dela Cruz, Juan P.">
+      </div>
+      <div class="field">
+        <label>Program</label>
+        <select>
+          <option>BS Information Technology</option>
+          <option>BS Computer Science</option>
+          <option>BS Business Administration</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Year Level</label>
+        <select>
+          <option>1st Year</option>
+          <option selected>3rd Year</option>
+          <option>4th Year</option>
+        </select>
+      </div>
+    </form>
+  </div>
+
+  <div class="panel">
+    <h3 style="margin-top:0; color:var(--primary);">Available Subjects</h3>
+    <table>
+      <thead><tr><th>Code</th><th>Subject</th><th>Units</th><th>Schedule</th><th>Action</th></tr></thead>
+      <tbody>
+        <tr><td>IT301</td><td>Systems Integration</td><td>3</td><td>MWF 8:00-9:00</td><td><input type="checkbox" checked></td></tr>
+        <tr><td>IT302</td><td>Networking 2</td><td>3</td><td>TTH 9:30-11:00</td><td><input type="checkbox" checked></td></tr>
+        <tr><td>IT303</td><td>Capstone Project 1</td><td>3</td><td>MWF 1:00-2:30</td><td><input type="checkbox" checked></td></tr>
+        <tr><td>GE04</td><td>Ethics</td><td>3</td><td>TTH 2:00-3:30</td><td><input type="checkbox"></td></tr>
+      </tbody>
+    </table>
+    <div style="margin-top:20px; display:flex; gap:12px; flex-wrap:wrap;">
+      <button class="btn">Submit Registration</button>
+      <button class="btn btn-outline">Save as Draft</button>
+    </div>
+  </div>
+</div>
+
+<footer>PDM Student Portal &copy; 2026</footer>
+
+</body>
+</html>
